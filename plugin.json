@@ -1,0 +1,8 @@
+{
+  "id": "lang-cs",
+  "name": "Čeština",
+  "version": "1.0.0",
+  "description": "Čeština — jazyk uživatelského rozhraní aplikace Starfold.",
+  "author": "Starfold",
+  "api": 1
+}
